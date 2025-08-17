@@ -1,0 +1,8 @@
+loadFile("../BouncingBall.mo");
+getErrorString();
+
+simulate(BouncingBall, startTime=0, stopTime=3, numberOfIntervals=500, method="dassl");
+getErrorString();
+
+val(h, 0.5); // altura no tempo 0.5 s
+plot(h)
