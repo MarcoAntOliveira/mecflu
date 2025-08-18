@@ -1,8 +1,13 @@
-loadFile("../BouncingBall.mo");
+loadFile("../Tank.mo");
 getErrorString();
 
-simulate(BouncingBall, startTime=0, stopTime=3, numberOfIntervals=500, method="dassl");
+simulate(Tank, startTime=0, stopTime=3, numberOfIntervals=500, method="dassl");
 getErrorString();
 
 val(h, 0.5); // altura no tempo 0.5 s
-plot(h)
+
+simulate(Tank, stopTime=50);
+getErrorString();
+
+// pega o arquivo de resultados
+getSimulationResult();
